@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "playermanager",
+	"version": "${version}",
+	"name": "Player Manager",
+	"description": "Client-side player list, profiles, favorites, private notes and player history.",
+	"authors": [
+		"You"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.playermanager.PlayerManagerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
